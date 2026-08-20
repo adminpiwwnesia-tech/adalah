@@ -1,0 +1,12 @@
+{
+  "name": "freefire-web-checker",
+  "version": "1.0.0",
+  "description": "Free Fire UID checker web",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
